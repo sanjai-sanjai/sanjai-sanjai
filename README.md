@@ -20,7 +20,7 @@ I'm a pre-final-year mechatronics student in Coimbatore, India. I build AI syste
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sanjai-sanjai/Mission-Possible-Ooty-Hacks-"><img src="assets/echoes.jpg" width="100%" alt="3D kingfisher calling in front of the ECHOES wildlife dashboard"></a>
+<a href="https://github.com/sanjai-sanjai/Mission-Possible-Ooty-Hacks-"><img src="assets/echoes.jpg" width="100%" alt="Three wild Asian elephants outlined and named, with the waveform of a bird call below"></a>
 <h3><a href="https://github.com/sanjai-sanjai/Mission-Possible-Ooty-Hacks-">ECHOES: wildlife AI</a></h3>
 Identifies Western Ghats wildlife from photos and sound, and says so when it doesn't know the species.
 <br><br>
@@ -49,7 +49,7 @@ Watches a grandmother cook once, then turns it into a step-by-step recipe in 11 
 <sub>Python, React, AWS Lambda, Step Functions, DynamoDB</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/sanjai-sanjai/Mission-Possible"><img src="assets/predictive-maintenance.jpg" width="100%" alt="3D motor with an overheating bearing in front of the predictive maintenance dashboard"></a>
+<a href="https://github.com/sanjai-sanjai/Mission-Possible"><img src="assets/predictive-maintenance.jpg" width="100%" alt="Laptop showing the predictive maintenance dashboard beside two steel ball bearings"></a>
 <h3><a href="https://github.com/sanjai-sanjai/Mission-Possible">Predictive maintenance dashboard</a></h3>
 Shows machine health, remaining useful life and likely failures for a whole plant in one view.
 <br><br>
@@ -62,6 +62,7 @@ Shows machine health, remaining useful life and likely failures for a whole plan
 
 **More work**
 
+- **[Sana AI](https://github.com/sanjai-sanjai/Sana-Ai--All-working):** an AI study companion with voice calls that keep students on track, revision tools and group study. Shortlisted for Smart India Hackathon 2026 (college round).
 - **[PattuKutty](https://www.pattukuttyclothing.com):** a live clothing store with catalog, payments and orders. Freelance project, co-built by a team of 2 with React, Node.js and PostgreSQL.
 - **AI perimeter security:** detects intruders in real time with 95% accuracy. First Prize, AI-Based Perimeter Security Hackathon 2026.
 
@@ -91,3 +92,5 @@ Shipped web features that handle 500+ user interactions a day, and cut average p
 **Certifications:** AWS Cloud Foundations, Java, DSA in Java, and Machine Learning and AI (NPTEL, Coursera).
 
 Have a role or a project in mind? Write to me at [sanjairagunath7@gmail.com](mailto:sanjairagunath7@gmail.com).
+
+<sub>[Image credits](assets/CREDITS.md)</sub>
