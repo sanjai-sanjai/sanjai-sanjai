@@ -62,7 +62,7 @@ Shows machine health, remaining useful life and likely failures for a whole plan
 
 **More work**
 
-- **[Sana AI](https://github.com/sanjai-sanjai/Sana-Ai--All-working):** an AI study companion with voice calls that keep students on track, revision tools and group study. Shortlisted for Smart India Hackathon 2026 (college round).
+- **[Sana AI](https://github.com/sanjai-sanjai/Sana-Ai--All-working):** an AI study companion with voice calls that keep students on track, revision tools and group study. Shortlisted for Smart India Hackathon 2026 (college round). [Try the live app](https://sanaaifinal.vercel.app).
 - **[PattuKutty](https://www.pattukuttyclothing.com):** a live clothing store with catalog, payments and orders. Freelance project, co-built by a team of 2 with React, Node.js and PostgreSQL.
 - **AI perimeter security:** detects intruders in real time with 95% accuracy. First Prize, AI-Based Perimeter Security Hackathon 2026.
 
